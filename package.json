@@ -10,7 +10,7 @@
   },
   "scripts": {
     "start": "vite",
-    "dev": "vite",
+    "dev": "vite --open",
     "build": "vite build",
     "preview": "vite preview",
     "sync": "aws s3 sync ./dist/portfolio s3://www.komasurfer.com/portfolio",

@@ -229,13 +229,7 @@ export function LaptopFrame({img}) {
 		  t = 16.5,
 		  h = 62
 
-	const bgs = [
-		'f-2b40699a-2aad-4bdd-8b6f-fbfe2b5d6438.png',
-		'f-3339240f-0088-47f0-8fb0-f2a0d11a9d8a.png',
-		'f-c647d553-f7c6-44d0-aea2-13094d7c8af1.png',
-		'f-d07f1a6c-a3c0-49a7-b2e4-37e8d4fb219d.png',
-	]
-	const bg = `${basepath}/${bgs[Math.floor(Math.random() * bgs.length + 1)]}`
+	const bg = `${basepath}/f-d07f1a6c-a3c0-49a7-b2e4-37e8d4fb219d.png`
 
 	const [left, setLeft] = useState(l)
 	const [width, setWidth] = useState(w)
